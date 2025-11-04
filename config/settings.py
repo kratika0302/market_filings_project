@@ -14,4 +14,4 @@ if GEMINI_API_KEY:
     genai.configure(api_key=GEMINI_API_KEY)
 
 # Example watchlist
-WATCHLIST = ["Apple Inc.", "Tesla, Inc.", "Microsoft Corporation"]
+WATCHLIST = ["BARCLAYS BANK PLC","BANK OF NOVA SCOTIA","JPMorgan Chase Financial Co. LLC","BANK OF MONTREAL /CAN/","Morgan Stanley Bank of America Merrill Lynch Trust"]
